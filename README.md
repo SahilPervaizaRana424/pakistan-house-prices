@@ -2,6 +2,8 @@
 
 Estimate the asking price of a home in **Islamabad, Karachi, Lahore or Multan** from its neighbourhood, type, size, bedrooms and bathrooms.
 
+**[Try the live app](https://pakistan-house-prices-lvxrrv8tdjljuwth8eqvne.streamlit.app/)** (it may take a minute to wake up)
+
 ![The app showing an estimate and its likely range](docs/app.png)
 
 ## Results
