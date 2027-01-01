@@ -68,7 +68,8 @@ low, middle, high = predict_range(model, home, metrics["margins"])
 with st.container(border=True):
     st.metric("Estimated asking price", f"PKR {rupees(middle)}")
     st.write(f"Likely between **{rupees(low)}** and **{rupees(high)}**.")
-    st.caption("In tests, about 8 in 10 homes were inside this range. Prices are from January 2025 listings.")
+    st.caption("In tests, about 8 in 10 homes were inside this range. Prices are from January 2025 listings. "
+               "This is a student project, not a property valuation.")
 
 similar = similar_homes(homes, home)
 if len(similar) < 5:
@@ -95,4 +96,4 @@ with st.expander("How accurate is this?"):
                        "Inside the range": f"{row['in_range_pct']}%"} for name, row in metrics["test_by_city"].items()]),
         hide_index=True, width="stretch",
     )
-    st.write("The model does not know a home's age, condition or exact street. Do not use it as a valuation.")
+    st.write("The model does not know a home's age, condition or exact street.")
