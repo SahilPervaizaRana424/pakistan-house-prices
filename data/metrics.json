@@ -1,0 +1,99 @@
+{
+  "comparison": {
+    "Simple guess (city price per marla)": {
+      "homes": 3028,
+      "median_error_pct": 26.7,
+      "mean_error_pct": 39.8,
+      "within_20_pct": 40.7,
+      "mean_error_crore": 2.39
+    },
+    "Random forest": {
+      "homes": 3028,
+      "median_error_pct": 16.6,
+      "mean_error_pct": 24.6,
+      "within_20_pct": 56.9,
+      "mean_error_crore": 1.63
+    },
+    "Gradient boosting": {
+      "homes": 3028,
+      "median_error_pct": 18.1,
+      "mean_error_pct": 26.4,
+      "within_20_pct": 53.7,
+      "mean_error_crore": 1.75
+    },
+    "Ridge regression": {
+      "homes": 3028,
+      "median_error_pct": 16.0,
+      "mean_error_pct": 23.4,
+      "within_20_pct": 59.2,
+      "mean_error_crore": 1.53
+    }
+  },
+  "test": {
+    "homes": 751,
+    "median_error_pct": 14.7,
+    "mean_error_pct": 20.6,
+    "within_20_pct": 63.2,
+    "mean_error_crore": 1.23
+  },
+  "test_simple_guess": {
+    "homes": 751,
+    "median_error_pct": 24.6,
+    "mean_error_pct": 35.3,
+    "within_20_pct": 43.5,
+    "mean_error_crore": 2.29
+  },
+  "test_by_city": {
+    "Islamabad": {
+      "homes": 206,
+      "median_error_pct": 15.4,
+      "mean_error_pct": 21.8,
+      "within_20_pct": 65.0,
+      "mean_error_crore": 1.79,
+      "in_range_pct": 84.5
+    },
+    "Karachi": {
+      "homes": 171,
+      "median_error_pct": 19.7,
+      "mean_error_pct": 24.8,
+      "within_20_pct": 51.5,
+      "mean_error_crore": 1.55,
+      "in_range_pct": 81.9
+    },
+    "Lahore": {
+      "homes": 187,
+      "median_error_pct": 18.7,
+      "mean_error_pct": 22.2,
+      "within_20_pct": 55.1,
+      "mean_error_crore": 1.27,
+      "in_range_pct": 80.7
+    },
+    "Multan": {
+      "homes": 187,
+      "median_error_pct": 10.2,
+      "mean_error_pct": 13.7,
+      "within_20_pct": 80.2,
+      "mean_error_crore": 0.29,
+      "in_range_pct": 80.7
+    }
+  },
+  "test_in_range_pct": 82.0,
+  "margins": {
+    "Islamabad": [
+      0.675,
+      1.41
+    ],
+    "Karachi": [
+      0.654,
+      1.454
+    ],
+    "Lahore": [
+      0.667,
+      1.419
+    ],
+    "Multan": [
+      0.815,
+      1.207
+    ]
+  }
+}
